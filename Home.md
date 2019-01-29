@@ -15,3 +15,7 @@ IMAGE 1:ROBOT MUSCIAN
 |SL.NO|NAME|RATING|
 |----|----|---|
 |1|STEPPER MOTOR|5|
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGQGVwpw_lw25cdRdRUaLuJ1xf7cafwTt6SOPc5pICVzoStqys)
+
+issue image
